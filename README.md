@@ -1,4 +1,4 @@
-# RAG for Complex Data in Financial Analysis
+# RAG for Complex Data in Financial Analysis 🚀
 
 ## Project Overview
 
@@ -20,7 +20,7 @@ This project implements a Retrieval-Augmented Generation (RAG) model designed fo
 ## Use Cases
 
 - Earnings report analysis
-- Market trend predictions
+- Market trend predictions 
 - Risk assessment
 - Investment strategy formulation
 - Financial forecasting
@@ -28,4 +28,4 @@ This project implements a Retrieval-Augmented Generation (RAG) model designed fo
 
 ---
 
-This project aims to revolutionize financial analysis by harnessing the power of advanced AI techniques. By combining vast financial knowledge with contextual understanding, we provide a tool that offers unparalleled insights into complex financial landscapes.
+This project aims to revolutionize financial analysis by harnessing the power of advanced AI techniques. By combining vast financial knowledge with contextual understanding, I provide a tool that offers unparalleled insights into complex financial landscapes.
