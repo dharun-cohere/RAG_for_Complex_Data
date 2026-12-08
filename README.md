@@ -22,7 +22,7 @@ This project implements a Retrieval-Augmented Generation (RAG) model designed fo
 - Earnings report analysis
 - Market trend predictions 
 - Risk assessment
-- Investment strategy formulation
+- Investment strategy formulations.
 - Financial forecasting
 
 
